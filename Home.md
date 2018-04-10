@@ -68,8 +68,8 @@ In addition to data source directories, the following are found under the packag
 * [[setup.sh | Repos-Setup-Script]]
 
 #### Used to get/set the version to download - Applicable only to release-centric sources
-* [[getDataSourceVersion.sh | Package-Dataset-Version-Getter]]
-* [[setDataSourceVersion.sh | Package-Dataset-Version-Setter]]
+* [[getDataSourceVersion.sh | Dataset-Version-Getter]]
+* [[setDataSourceVersion.sh | Dataset-Version-Setter]]
 
 #### Download Automation Trigger
 * [[trigger_download.sh | Package-Manager-Automation-Trigger]]
