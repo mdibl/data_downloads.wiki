@@ -20,7 +20,7 @@ will depend on the way a given data source publishes its data.
  or as specified in variables DATASETS, or/and TAXA in the data source configuration file 
 
 ## Getting Started
-* [[How To Install This Repos| How-To-Install-This-Repos]]
+* [[How To Install This Package| How-To-Install-This-Package]]
 * [[How To Run Dataset Download | How-To-Run-Dataset-Download]]
 * [[Bioinformatics Database Included | Bioinformatics-Database-Included]]
 
