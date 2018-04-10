@@ -30,7 +30,10 @@ will depend on the way a given data source publishes its data.
 This was tested on Linux and Mac OS environments
 
 ### Software 
-Globally Installed dependencies 
+The main dependency of this package is **wget** utilities - but
+if you want to untar downloaded datasets then make sure tar, unzip,
+and gunzip utilities are installed as well.
+
 * wget
 * tar
 * unzip
