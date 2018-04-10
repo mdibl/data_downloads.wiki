@@ -1,6 +1,6 @@
 ## Release-Centric Data Sources
 
-The following Databases publish their dataset by release 
+The following Databases publish their dataset by release. 
 
 * [ Ensembl ][1]
 * [ Wormbase ][2]
@@ -8,8 +8,8 @@ The following Databases publish their dataset by release
 * [ OrthoDB ][4]
 
 ## Non Release-Centric Data Sources
-The following Databases do not associate datasets to 
-releases 
+The following Databases do not associate datasets publications to 
+ data source releases 
 
 * Go
 * NCBI
@@ -19,5 +19,4 @@ releases
 [2]: https://github.com/mdibl/data_downloads/tree/master/wormbase
 [3]: https://github.com/mdibl/data_downloads/tree/master/mirbase
 [4]: https://github.com/mdibl/data_downloads/tree/master/orthodb
-
 
