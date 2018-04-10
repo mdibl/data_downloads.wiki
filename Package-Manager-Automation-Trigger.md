@@ -3,11 +3,11 @@ to download the current version of the Data source.
 
 If a second argument is specified, then it's used as the version to download.
 
-## Usage : ./trigger_download.sh <source_name> <source_version>
+### Usage : ./trigger_download.sh <source_name> <source_version>
 1. cd to the repos root directory
 2. run ./trigger_download.sh <source_name><source_version>
 
-## What it does:
+### What it does:
  1) sources global configs
  2) Calls the appropriate getSourceVersion.sh/setSourceVersion.sh to update the release flag file
  3) Check if the specified tool version is installed
