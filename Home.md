@@ -2,7 +2,7 @@
 
 A repository to create automations that download external bioinformatics Datasets.
 
-For each database source, this package can be setup to run an automation that checks if a new version of the database is available. As soon as it detects a new release , the automation will download it locally.
+For each Bioinformatics database source, this package can be setup to run an automation that checks if a new version of the database is available. As soon as it detects a new release , the automation will download it locally.
 
 ## What It Does
 
@@ -18,3 +18,8 @@ will depend on the way a given data source publishes its data.
 ### Non Release-Centric Data Sources
  Under data source root directory, the files will be stored by datasets
  or as specified in variables DATASETS, or/and TAXA in the data source configuration file 
+
+## Getting Started
+* [[How To Install This Repos| How-To-Install-This-Repos]]
+* [[How To Run Dataset Download | How-To-Run-Dataset-Download]]
+* [[Bioinformatics Database Included | Bioinformatics-Database-Included]]
