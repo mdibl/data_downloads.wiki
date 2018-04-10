@@ -22,7 +22,7 @@ will depend on the way a given data source publishes its data.
 ## Getting Started
 * [[How To Install This Package| How-To-Install-This-Package]]
 * [[How To Run Dataset Download | How-To-Run-Dataset-Download]]
-* [[Bioinformatics Database Included | Bioinformatics-Database-Included]]
+* [[Bioinformatics Databases Included | Bioinformatics-Databases-Included]]
 
 ## Dependencies
 ### System
