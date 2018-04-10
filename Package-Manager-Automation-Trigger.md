@@ -9,7 +9,7 @@ If a second argument is specified, then it's used as the version to download.
 
 ### What it does:
  1) sources global configs
- 2) Calls the appropriate getSourceVersion.sh/setSourceVersion.sh to update the release flag file
+ 2) Calls the appropriate getDataSourceVersion.sh/setDataSourceVersion.sh to update the release flag file
  3) Check if the specified tool version is installed
  4) Trigger the download if the specified source's version is not installed
  5) If needed, creates symbolic "current" to point to the latest version
