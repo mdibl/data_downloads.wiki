@@ -17,6 +17,6 @@ Example: ./setDataVersion.sh ensembl 91
 the pattern specified in REPOS_TAG_PATTERN variable in the source's specific config file.
 
 ```
- For example in bamtools_package.cfg, 
-the pattern Is  REPOS_TAG_PATTERN="^v[0-9]+\.[0-9]+\.[0-9]+$"
+ For example in orthodb_package.cfg, 
+the pattern Is  REPOS_TAG_PATTERN="^v[0-9]+\.[0-9]+$"
 ```
