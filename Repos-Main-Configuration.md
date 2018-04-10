@@ -10,7 +10,7 @@ You only need to modify the following three base directories :
 
 ```
 This is the base directory of all external Data sources - 
-A directory for each downloaded source will be found here. 
+A directory is created for each downloaded source. 
 
 Example:
 EXTERNAL_DATA_BASE=/data/external
