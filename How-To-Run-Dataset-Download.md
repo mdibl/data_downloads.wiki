@@ -19,3 +19,6 @@ Example 2: ./trigger_download.sh ensembl 91
 
 The above command tells the trigger script to download Ensembl release 91
 ```
+
+**Note:**
+``` The second argument will be used only for release-centric sources ```
