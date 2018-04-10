@@ -25,8 +25,22 @@ will depend on the way a given data source publishes its data.
 * [[Bioinformatics Database Included | Bioinformatics-Database-Included]]
 
 ## Dependencies
+### System
+
+This was tested on Linux and Mac OS environments
+
+### Software 
 Globally Installed dependencies 
 * wget
 * tar
 * unzip
 * gunzip
+
+```
+To verify that these software are installed, run the following commands:
+To check wget install, run:   which wget
+To check tar install, run:    which tar
+To check unzip install, run:  which unzip
+To check gunzip install, run: which gunzip
+
+```
