@@ -5,8 +5,7 @@ The script  can be ran either by proving the full path to the script, or
 from the repos's root directory.
 In this tutorial we assume we are running all the scripts from the repos root.
 
-**trigger_download.sh** is a wrapper script that calls 
-gWrapper script to call getSourceVersion.sh/setSourceVersion.sh and download.sh scripts 
+**trigger_download.sh** is a wrapper script that calls getSourceVersion.sh/setSourceVersion.sh and download.sh scripts 
 to download the current version of the Data source.
 If a second argument is specified, then it's used as the version to download.
 
