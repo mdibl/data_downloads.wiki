@@ -40,17 +40,8 @@ Then we will have -
 * **LOGS_BASE**
 
 ```
-All the logs generated from the installs will be stored under LOGS_BASE
+All the logs generated from download scripts will be stored under LOGS_BASE/data_downloads
 
 Example: LOGS_BASE=/data/logs
-then logs will be under /data/logs/package_downloads
-```
-* **PACKAGE_DOWNLOADS_BASE**
-
-```
-The full path to where package_downloads is installed.
-
-Example:
-PACKAGE_DOWNLOADS_BASE=/home/bioadmin/package_downloads
-
+then logs will be under /data/logs/data_downloads
 ```
