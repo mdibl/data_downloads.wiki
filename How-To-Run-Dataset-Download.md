@@ -13,8 +13,10 @@ If a second argument is specified, then it's used as the version to download.
 **USAGE:** ./trigger_download.sh source_name [release_version]
 ```
 Example 1: ./trigger_download.sh ensembl
+
 The above command tells the trigger script to download Ensembl's latest release
 
 Example 2: ./trigger_download.sh ensembl 91
+
 The above command tells the trigger script to download Ensembl release 91
 ```
