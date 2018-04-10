@@ -8,7 +8,7 @@ The following Databases publish their dataset by release
 * OrthoDB
 
 ## Non Release-Centric Data Sources
-The following Database do not associate datasets to 
+The following Databases do not associate datasets to 
 releases 
 
 * Go
