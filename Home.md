@@ -71,14 +71,11 @@ In addition to data source directories, the following are found under the packag
 * [[getDataSourceVersion.sh | Package-Dataset-Version-Getter]]
 * [[setDataSourceVersion.sh | Package-Dataset-Version-Setter]]
 
-#### Package Manager Automation Trigger
+#### Download Automation Trigger
 * [[trigger_download.sh | Package-Manager-Automation-Trigger]]
 
-#### Package Manager
-* [[runGetPackage.sh | Package-Manager]]
-
-#### Used by the Package Manager to download datasets
+#### Used by the Trigger to download datasets
 * [[download.sh | Package-Downloader ]]
 
-#### Package Manager Helpers - 
+#### Trigger Helpers - 
 * [[unzipFasta.sh | Unzip-Data]]
