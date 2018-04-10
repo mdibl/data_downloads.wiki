@@ -21,6 +21,21 @@ Then we will have -
 ....
 
 ```
+* **SCRATCH_DATA_BASE**
+
+```
+This is the base directory to store unzipped datasets - 
+A directory for each downloaded source will be found here. 
+
+Example:
+SCRATCH_DATA_BASE=/data/scratch
+
+Then we will have -
+- /data/scratch/ensembl -- based directory for all Ensembl releases downloaded 
+- /data/scratch/wormbase -- based directory for all Wormbase releases downloaded 
+....
+
+```
 
 * **LOGS_BASE**
 
