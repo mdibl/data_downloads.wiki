@@ -56,9 +56,8 @@ Each source is a sub-directory that contains:
 2. [[a readme file | Source-Specific-Readme]]
 3. [[a download script (only for some Sources) | Source-Specific-Download-Script]]
 
-The name of each tool is all in lowercase and matches the name of the install root directory of the tool.
-Different versions of each tools are installed under the same root directory and the name of
-the root directory is the same as the tool's name.
+The name of each source is all in lowercase and matches the name of the download root directory of the source.
+Different versions of each source - where applicable - are downloaded under the same root directory and the name of the root directory is the same as the source's name.
 
 ### Main Scripts and Config 
 
