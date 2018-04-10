@@ -25,3 +25,8 @@ will depend on the way a given data source publishes its data.
 * [[Bioinformatics Database Included | Bioinformatics-Database-Included]]
 
 ## Dependencies
+Globally Installed dependencies 
+* wget
+* tar
+* unzip
+* gunzip
