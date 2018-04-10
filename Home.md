@@ -44,3 +44,39 @@ To check unzip install, run:  which unzip
 To check gunzip install, run: which gunzip
 
 ```
+
+## Repos Organization 
+### Data Sources
+
+Each source is a sub-directory that contains:
+1. [[a configuration file | Source-Specific-Config]]
+2. [[a readme file | Source-Specific-Readme]]
+3. [[a download script (only for some Sources) | Source-Specific-Download-Script]]
+
+The name of each tool is all in lowercase and matches the name of the install root directory of the tool.
+Different versions of each tools are installed under the same root directory and the name of
+the root directory is the same as the tool's name.
+
+### Main Scripts and Config 
+
+In addition to data source directories, the following are found under the package's root.
+
+#### Global config and setup
+* [[Configuration.default | Repos-Main-Configuration ]]
+* [[setup.sh | Repos-Setup-Script]]
+
+#### Used to get/set the version to download - Applicable only to release-centric sources
+* [[getDataSourceVersion.sh | Package-Dataset-Version-Getter]]
+* [[setDataSourceVersion.sh | Package-Dataset-Version-Setter]]
+
+#### Package Manager Automation Trigger
+* [[trigger_download.sh | Package-Manager-Automation-Trigger]]
+
+#### Package Manager
+* [[runGetPackage.sh | Package-Manager]]
+
+#### Used by the Package Manager to download datasets
+* [[download.sh | Package-Downloader ]]
+
+#### Package Manager Helpers - 
+* [[unzipFasta.sh | Unzip-Data]]
