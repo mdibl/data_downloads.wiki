@@ -6,7 +6,7 @@ For each Bioinformatics database source, this package can be setup to run an aut
 
 ## What It Does
 
-For each database source,the automation creates a root directory that is the name of the database in the path set in the main Configuration (EXTERNAL_DATA_BASE). The organization of files under these root directories
+For each database source,the automation creates a root directory that is the name of the database in the path defined by the standards - the path is set in the main Configuration (EXTERNAL_DATA_BASE). The organization of files under these root directories
 will depend on the way a given data source publishes its data.
 
 ### Release-Centric Data Sources
